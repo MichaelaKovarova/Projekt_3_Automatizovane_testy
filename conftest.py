@@ -8,5 +8,5 @@ def cookies(page):
     cookie_banner = page.locator('[data-testid="cwl-dialog-headline"]')
     cookie_banner.click()
 
-    button_refuse = page.locator("text='Souhlasím'")
+    button_refuse = page.locator('[data-testid="cw-button-agree-with-ads"]')
     button_refuse.click()
